@@ -1,0 +1,159 @@
+{
+  "app": {
+    "name": "Bazaar"
+  },
+  "common": {
+    "currency": "soʻm",
+    "error": "Xatolik yuz berdi",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "back": "Orqaga",
+    "remove": "Olib tashlash",
+    "increase": "Koʻpaytirish",
+    "decrease": "Kamaytirish"
+  },
+  "units": {
+    "kg": "kg",
+    "piece": "dona",
+    "bunch": "bogʻ",
+    "liter": "litr",
+    "pack": "qadoq"
+  },
+  "nav": {
+    "catalog": "Katalog",
+    "cart": "Savat",
+    "orders": "Buyurtmalar",
+    "presets": "Shablonlar",
+    "worker": "Ishchi"
+  },
+  "home": {
+    "title": "Bozor — uyingizgacha",
+    "subtitle": "Mahsulotlarni tanlang, biz bozordan olib kelamiz"
+  },
+  "catalog": {
+    "search": "Mahsulot qidirish...",
+    "sort": "Saralash",
+    "sortName": "Nomi boʻyicha",
+    "sortPriceAsc": "Arzonroq",
+    "sortPriceDesc": "Qimmatroq",
+    "all": "Hammasi",
+    "empty": "Mahsulot topilmadi",
+    "loadMore": "Yana koʻrsatish",
+    "add": "Savatga",
+    "min": "Minimum"
+  },
+  "cart": {
+    "title": "Savat",
+    "empty": "Savatingiz boʻsh",
+    "startShopping": "Xaridni boshlash",
+    "clear": "Tozalash",
+    "total": "Jami",
+    "priceNote": "Narxlar belgilangan. Mavjud boʻlmagan mahsulotlar summadan chiqariladi.",
+    "minOrder": "Minimal buyurtma summasi {{amount}} soʻm",
+    "checkout": "Buyurtma berish",
+    "loginToCheckout": "Kirish va buyurtma berish"
+  },
+  "auth": {
+    "login": "Kirish",
+    "logout": "Chiqish",
+    "title": "Kirish yoki roʻyxatdan oʻtish",
+    "phoneHint": "Telefon raqamingizga SMS-kod yuboramiz",
+    "codeHint": "{{phone}} raqamiga yuborilgan kodni kiriting",
+    "phone": "Telefon raqam",
+    "getCode": "Kod olish",
+    "code": "SMS-kod",
+    "verify": "Tasdiqlash",
+    "changePhone": "Raqamni oʻzgartirish",
+    "resend": "Kodni qayta yuborish",
+    "resendIn": "Qayta yuborish: {{s}} s",
+    "autoRegister": "Agar akkauntingiz boʻlmasa, avtomatik yaratiladi",
+    "welcome": "Xush kelibsiz!"
+  },
+  "address": {
+    "title": "Nomi (uy, ish)",
+    "city": "Shahar",
+    "street": "Koʻcha",
+    "house": "Uy",
+    "apartment": "Xonadon",
+    "entrance": "Kirish",
+    "floor": "Qavat",
+    "landmark": "Moʻljal",
+    "add": "Yangi manzil",
+    "default": "Manzil"
+  },
+  "checkout": {
+    "title": "Buyurtmani rasmiylashtirish",
+    "address": "Yetkazish manzili",
+    "time": "Yetkazish vaqti",
+    "leadNote": "Eng erta vaqt — hozirdan {{h}} soat keyin",
+    "today": "Bugun",
+    "tomorrow": "Ertaga",
+    "full": "Band",
+    "payment": "Toʻlov",
+    "pay_cash": "Naqd pul (yetkazib berilganda)",
+    "pay_card": "Karta (yetkazib berilganda)",
+    "comment": "Izoh (ixtiyoriy)",
+    "summary": "Buyurtma",
+    "items": "Mahsulotlar: {{n}}",
+    "delivery": "Yetkazish",
+    "free": "Bepul",
+    "place": "Buyurtma berish",
+    "pickSlot": "Yetkazish vaqtini tanlang",
+    "placed": "Buyurtma qabul qilindi!"
+  },
+  "status": {
+    "pending": "Kutilmoqda",
+    "collecting": "Yigʻilmoqda",
+    "ready_for_pickup": "Tayyor",
+    "delivering": "Yoʻlda",
+    "delivered": "Yetkazildi",
+    "cancelled": "Bekor qilindi"
+  },
+  "orders": {
+    "title": "Buyurtmalarim",
+    "empty": "Hali buyurtmalar yoʻq",
+    "number": "Buyurtma №{{id}}",
+    "itemsCount": "{{n}} ta mahsulot",
+    "notFound": "Buyurtma topilmadi",
+    "live": "Jonli",
+    "offline": "Aloqa yoʻq",
+    "checklist": "Roʻyxat",
+    "unavailable": "Bozorda topilmadi",
+    "collector": "Yigʻuvchi",
+    "courier": "Kuryer",
+    "cancel": "Buyurtmani bekor qilish",
+    "cancelConfirm": "Buyurtmani bekor qilasizmi?"
+  },
+  "presets": {
+    "title": "Shablonlarim",
+    "hint": "Shablon — saqlangan mahsulotlar toʻplami. Uni savatga qoʻshib, istalgan vaqtda buyurtma bering.",
+    "empty": "Shablonlar yoʻq. Savatdan yoki buyurtmadan yarating.",
+    "saveFromCart": "Savatni shablon sifatida saqlash",
+    "saveFromOrder": "Shablon sifatida saqlash",
+    "namePlaceholder": "Shablon nomi",
+    "saved": "Shablon saqlandi",
+    "use": "Savatga",
+    "added": "Savatga qoʻshildi: {{n}} ta",
+    "skipped": "Mavjud emas, oʻtkazib yuborildi: {{items}}",
+    "inactive": "mavjud emas",
+    "deleteConfirm": "Shablonni oʻchirasizmi?"
+  },
+  "worker": {
+    "title": "Ishchi paneli",
+    "collect": "Yigʻish",
+    "deliver": "Yetkazish",
+    "queue": "Navbat",
+    "mine": "Meniki",
+    "queueEmpty": "Navbat boʻsh",
+    "mineEmpty": "Sizda faol buyurtma yoʻq",
+    "progress": "Jarayon",
+    "bought": "Olindi",
+    "unavailable": "Yoʻq",
+    "undo": "Bekor qilish",
+    "claimCollect": "Yigʻishni boshlash",
+    "markReady": "Tayyor",
+    "itemsLeft": "Qoldi: {{n}} ta mahsulot",
+    "claimDeliver": "Yetkazishni boshlash",
+    "markDelivered": "Yetkazildi"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "app": {
+    "name": "Bazaar"
+  },
+  "common": {
+    "currency": "UZS",
+    "error": "Something went wrong",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "remove": "Remove",
+    "increase": "Increase",
+    "decrease": "Decrease"
+  },
+  "units": {
+    "kg": "kg",
+    "piece": "pc",
+    "bunch": "bunch",
+    "liter": "L",
+    "pack": "pack"
+  },
+  "nav": {
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "orders": "Orders",
+    "presets": "Templates",
+    "worker": "Work"
+  },
+  "home": {
+    "title": "The bazaar, delivered",
+    "subtitle": "Pick your products and we'll buy them at the bazaar for you"
+  },
+  "catalog": {
+    "search": "Search products...",
+    "sort": "Sort",
+    "sortName": "By name",
+    "sortPriceAsc": "Cheapest first",
+    "sortPriceDesc": "Most expensive first",
+    "all": "All",
+    "empty": "No products found",
+    "loadMore": "Show more",
+    "add": "Add to cart",
+    "min": "Min"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "startShopping": "Start shopping",
+    "clear": "Clear",
+    "total": "Total",
+    "priceNote": "Prices are fixed. Unavailable items are removed from the total.",
+    "minOrder": "Minimum order amount is {{amount}} UZS",
+    "checkout": "Checkout",
+    "loginToCheckout": "Log in to checkout"
+  },
+  "auth": {
+    "login": "Log in",
+    "logout": "Log out",
+    "title": "Log in or sign up",
+    "phoneHint": "We'll send an SMS code to your phone",
+    "codeHint": "Enter the code sent to {{phone}}",
+    "phone": "Phone number",
+    "getCode": "Get code",
+    "code": "SMS code",
+    "verify": "Confirm",
+    "changePhone": "Change number",
+    "resend": "Resend code",
+    "resendIn": "Resend in {{s}}s",
+    "autoRegister": "An account is created automatically if you don't have one",
+    "welcome": "Welcome!"
+  },
+  "address": {
+    "title": "Label (home, work)",
+    "city": "City",
+    "street": "Street",
+    "house": "House",
+    "apartment": "Apartment",
+    "entrance": "Entrance",
+    "floor": "Floor",
+    "landmark": "Landmark",
+    "add": "New address",
+    "default": "Address"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "address": "Delivery address",
+    "time": "Delivery time",
+    "leadNote": "Earliest slot is {{h}} hours from now",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "full": "Full",
+    "payment": "Payment",
+    "pay_cash": "Cash on delivery",
+    "pay_card": "Card on delivery",
+    "comment": "Comment (optional)",
+    "summary": "Order",
+    "items": "Items: {{n}}",
+    "delivery": "Delivery",
+    "free": "Free",
+    "place": "Place order",
+    "pickSlot": "Choose a delivery time",
+    "placed": "Order placed!"
+  },
+  "status": {
+    "pending": "Pending",
+    "collecting": "Collecting",
+    "ready_for_pickup": "Ready",
+    "delivering": "On the way",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled"
+  },
+  "orders": {
+    "title": "My orders",
+    "empty": "No orders yet",
+    "number": "Order #{{id}}",
+    "itemsCount": "{{n}} items",
+    "notFound": "Order not found",
+    "live": "Live",
+    "offline": "Offline",
+    "checklist": "Checklist",
+    "unavailable": "Not available at the bazaar",
+    "collector": "Collector",
+    "courier": "Courier",
+    "cancel": "Cancel order",
+    "cancelConfirm": "Cancel this order?"
+  },
+  "presets": {
+    "title": "My templates",
+    "hint": "A template is a saved set of products. Add it to your cart and order any time.",
+    "empty": "No templates yet. Create one from your cart or a past order.",
+    "saveFromCart": "Save cart as template",
+    "saveFromOrder": "Save as template",
+    "namePlaceholder": "Template name",
+    "saved": "Template saved",
+    "use": "Add to cart",
+    "added": "Added to cart: {{n}}",
+    "skipped": "Unavailable, skipped: {{items}}",
+    "inactive": "unavailable",
+    "deleteConfirm": "Delete this template?"
+  },
+  "worker": {
+    "title": "Worker panel",
+    "collect": "Collect",
+    "deliver": "Deliver",
+    "queue": "Queue",
+    "mine": "Mine",
+    "queueEmpty": "The queue is empty",
+    "mineEmpty": "You have no active orders",
+    "progress": "Progress",
+    "bought": "Bought",
+    "unavailable": "N/A",
+    "undo": "Undo",
+    "claimCollect": "Start collecting",
+    "markReady": "Ready",
+    "itemsLeft": "{{n}} items left",
+    "claimDeliver": "Take delivery",
+    "markDelivered": "Delivered"
+  }
+}

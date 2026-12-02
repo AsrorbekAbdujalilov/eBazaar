@@ -1,0 +1,119 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: uz\n"
+
+msgid "Account is disabled."
+msgstr "Akkaunt bloklangan."
+
+msgid "Admin"
+msgstr "Administrator"
+
+msgid "All items are unavailable. Ask the admin to cancel the order."
+msgstr "Barcha mahsulotlar mavjud emas. Buyurtmani bekor qilish uchun administratorga murojaat qiling."
+
+msgid "Bazaar confirmation code: %(code)s"
+msgstr "Bozor tasdiqlash kodi: %(code)s"
+
+msgid "Cart token is missing."
+msgstr "Savat identifikatori yoʻq."
+
+msgid "Collector"
+msgstr "Yigʻuvchi"
+
+msgid "Could not send SMS. Please try again."
+msgstr "SMS yuborib boʻlmadi. Qayta urinib koʻring."
+
+msgid "Courier"
+msgstr "Kuryer"
+
+msgid "Customer"
+msgstr "Mijoz"
+
+msgid "Delivery must be at least %(h)s hours from now."
+msgstr "Yetkazib berish kamida %(h)s soatdan keyin boʻlishi kerak."
+
+msgid "Delivery slot must start on the hour."
+msgstr "Yetkazish vaqti butun soatdan boshlanishi kerak."
+
+msgid "Enter a valid Uzbek phone number (+998 XX XXX XX XX)."
+msgstr "Toʻgʻri telefon raqam kiriting (+998 XX XXX XX XX)."
+
+msgid "Invalid item status."
+msgstr "Mahsulot holati notoʻgʻri."
+
+msgid "Invalid quantity: minimum %(min)s, step %(step)s."
+msgstr "Miqdor notoʻgʻri: minimum %(min)s, qadam %(step)s."
+
+msgid "Mark every item as collected or unavailable first."
+msgstr "Avval har bir mahsulotni yigʻilgan yoki mavjud emas deb belgilang."
+
+msgid "Minimum order amount is %(amount)s UZS."
+msgstr "Minimal buyurtma summasi %(amount)s soʻm."
+
+msgid "None of the products in this order are available any more."
+msgstr "Bu buyurtmadagi mahsulotlarning hech biri endi mavjud emas."
+
+msgid "Order not found."
+msgstr "Buyurtma topilmadi."
+
+msgid "Selected date is too far ahead."
+msgstr "Tanlangan sana juda uzoq."
+
+msgid "Selected time is outside working hours."
+msgstr "Tanlangan vaqt ish vaqtidan tashqarida."
+
+msgid "Some products in your cart are no longer available. Please review your cart."
+msgstr "Savatdagi baʼzi mahsulotlar endi mavjud emas. Savatni tekshiring."
+
+msgid "The code has expired. Request a new one."
+msgstr "Kod muddati tugagan. Yangisini soʻrang."
+
+msgid "This action is not possible in the current order status."
+msgstr "Bu amal buyurtmaning hozirgi holatida mumkin emas."
+
+msgid "This order is assigned to another worker."
+msgstr "Bu buyurtma boshqa xodimga biriktirilgan."
+
+msgid "This product is not available."
+msgstr "Bu mahsulot mavjud emas."
+
+msgid "This time slot is full. Choose another one."
+msgstr "Bu vaqt band. Boshqasini tanlang."
+
+msgid "Too many code requests. Please try again later."
+msgstr "Kod soʻrovlari juda koʻp. Keyinroq urinib koʻring."
+
+msgid "Too many wrong attempts. Request a new code."
+msgstr "Juda koʻp xato urinish. Yangi kod soʻrang."
+
+msgid "Wrong code."
+msgstr "Kod notoʻgʻri."
+
+msgid "You do not have permission for this action."
+msgstr "Bu amal uchun ruxsatingiz yoʻq."
+
+msgid "Your cart is empty."
+msgstr "Savatingiz boʻsh."
+
+msgid "bunch"
+msgstr "bogʻ"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "liter"
+msgstr "litr"
+
+msgid "pack"
+msgstr "qadoq"
+
+msgid "piece"
+msgstr "dona"
+
+msgid "Uzbek"
+msgstr "Oʻzbekcha"
+
+msgid "Russian"
+msgstr "Ruscha"
+
+msgid "English"
+msgstr "Inglizcha"

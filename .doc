@@ -1,0 +1,8 @@
+you don't need to code right now, just planning:
+I want to make internet bazaar where users shop, but we don't hold the items, we rather have workers that when users for example adds what to take, and orders, workers in bazaar should quickly collect items and deliver them. My project is like that.
+We need languages of Uzbek, Russian and English, where Uzbek is default.
+Lets do backend as Django+restframework and frontend as Vite, USE API.
+First when users enter, they can login and register, then go to what to order with filter like grocieries, cleaning tools and whatever, if user is not registered or logged in, save what they added to their backend and after login or register still remain. User adds to cart, then orders from the cart, and in other end order came to workers. In worker panel, they can see order and they can see order as checklist and mark as done some products if they purchased from bazaar and user can see in real time.
+
+Also add delivery time chosen by user, minumum of 2 hours
+Also allow user to add templates which as stored as fixed product combination that user can choose and order any time

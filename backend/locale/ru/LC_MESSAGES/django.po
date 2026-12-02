@@ -1,0 +1,119 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ru\n"
+
+msgid "Account is disabled."
+msgstr "Аккаунт отключён."
+
+msgid "Admin"
+msgstr "Администратор"
+
+msgid "All items are unavailable. Ask the admin to cancel the order."
+msgstr "Все товары недоступны. Попросите администратора отменить заказ."
+
+msgid "Bazaar confirmation code: %(code)s"
+msgstr "Код подтверждения Bazaar: %(code)s"
+
+msgid "Cart token is missing."
+msgstr "Отсутствует идентификатор корзины."
+
+msgid "Collector"
+msgstr "Сборщик"
+
+msgid "Could not send SMS. Please try again."
+msgstr "Не удалось отправить SMS. Попробуйте ещё раз."
+
+msgid "Courier"
+msgstr "Курьер"
+
+msgid "Customer"
+msgstr "Клиент"
+
+msgid "Delivery must be at least %(h)s hours from now."
+msgstr "Доставка возможна не раньше чем через %(h)s ч."
+
+msgid "Delivery slot must start on the hour."
+msgstr "Слот доставки должен начинаться в начале часа."
+
+msgid "Enter a valid Uzbek phone number (+998 XX XXX XX XX)."
+msgstr "Введите корректный номер телефона (+998 XX XXX XX XX)."
+
+msgid "Invalid item status."
+msgstr "Неверный статус товара."
+
+msgid "Invalid quantity: minimum %(min)s, step %(step)s."
+msgstr "Неверное количество: минимум %(min)s, шаг %(step)s."
+
+msgid "Mark every item as collected or unavailable first."
+msgstr "Сначала отметьте каждый товар как собранный или недоступный."
+
+msgid "Minimum order amount is %(amount)s UZS."
+msgstr "Минимальная сумма заказа %(amount)s сум."
+
+msgid "None of the products in this order are available any more."
+msgstr "Ни один товар из этого заказа больше не доступен."
+
+msgid "Order not found."
+msgstr "Заказ не найден."
+
+msgid "Selected date is too far ahead."
+msgstr "Выбранная дата слишком далеко."
+
+msgid "Selected time is outside working hours."
+msgstr "Выбранное время вне рабочих часов."
+
+msgid "Some products in your cart are no longer available. Please review your cart."
+msgstr "Некоторые товары в корзине больше недоступны. Проверьте корзину."
+
+msgid "The code has expired. Request a new one."
+msgstr "Срок действия кода истёк. Запросите новый."
+
+msgid "This action is not possible in the current order status."
+msgstr "Это действие невозможно в текущем статусе заказа."
+
+msgid "This order is assigned to another worker."
+msgstr "Этот заказ закреплён за другим сотрудником."
+
+msgid "This product is not available."
+msgstr "Этот товар недоступен."
+
+msgid "This time slot is full. Choose another one."
+msgstr "Это время занято. Выберите другое."
+
+msgid "Too many code requests. Please try again later."
+msgstr "Слишком много запросов кода. Попробуйте позже."
+
+msgid "Too many wrong attempts. Request a new code."
+msgstr "Слишком много неверных попыток. Запросите новый код."
+
+msgid "Wrong code."
+msgstr "Неверный код."
+
+msgid "You do not have permission for this action."
+msgstr "У вас нет прав для этого действия."
+
+msgid "Your cart is empty."
+msgstr "Ваша корзина пуста."
+
+msgid "bunch"
+msgstr "пучок"
+
+msgid "kg"
+msgstr "кг"
+
+msgid "liter"
+msgstr "литр"
+
+msgid "pack"
+msgstr "упаковка"
+
+msgid "piece"
+msgstr "шт"
+
+msgid "Uzbek"
+msgstr "Узбекский"
+
+msgid "Russian"
+msgstr "Русский"
+
+msgid "English"
+msgstr "Английский"
